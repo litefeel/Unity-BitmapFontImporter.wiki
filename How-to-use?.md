@@ -11,6 +11,8 @@ Bitmap Font Importer will convert .fnt file to Font file.
 5. Drag the `Font Material` in font1 to `Material` property of myText.
 6. Input some thing to Text property of myText.
 
+![](https://raw.githubusercontent.com/lite3/Unity-BitmapFontImporter/master/AssetStore/screenshots2.png)
+
 
 ####How to convert exsit .fnt file?
 Right click .fnt file and select **Bitmap Font** -> **Rebuild Bitmap Font**
@@ -18,7 +20,7 @@ Right click .fnt file and select **Bitmap Font** -> **Rebuild Bitmap Font**
 #### How to convert all .fnt file?
 Right click Assets window and select **Bitmap Font** -> **Rebuild All Bitmap Font**
 
-
+![](https://raw.githubusercontent.com/lite3/Unity-BitmapFontImporter/master/AssetStore/screenshots.png)
 
 
 
